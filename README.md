@@ -2,6 +2,10 @@
 
 This template should help get you started developing with Vue 3 in Vite.
 
+[![Laravel Forge Site Deployment Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fforge.laravel.com%2Fsite-badges%2F53964f48-34cc-48c7-95d6-f8449ca62c8b%3Fdate%3D1%26label%3D1&style=for-the-badge)](https://forge.laravel.com/servers/473113/sites/2419372)
+
+[![Laravel Forge Site Deployment Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fforge.laravel.com%2Fsite-badges%2Fa34bde5a-f7f6-4ce2-bed0-6a46e887c75c%3Fdate%3D1%26label%3D1&style=for-the-badge)](https://forge.laravel.com/servers/468226/sites/2419362)
+
 ## Project Setup
 
 ```sh
