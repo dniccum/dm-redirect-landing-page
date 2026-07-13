@@ -7,11 +7,15 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        serif: "'Gelasio', serif",
-        sans: "'Plus Jakarta Sans', sans-serif",
-      }
+        heading: "'Mulish', sans-serif",
+        sans: "'Mulish', sans-serif",
+      },
+      colors: {
+        'dm-teal': '#0B6C80',
+        'dm-accent': '#F5A81C',
+        'dm-gray': '#4D4D4D',
+      },
     },
   },
   plugins: [],
 }
-
